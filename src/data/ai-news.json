@@ -1,6 +1,20 @@
 {
-  "generatedAt": "2026-12-04T11:32:28.713Z",
+  "generatedAt": "2026-12-05T04:23:40.975Z",
   "items": [
+    {
+      "id": "10ljlt9",
+      "title": "Expanding AI access for California’s public servants",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/news/rss.xml",
+      "publishedAt": "2026-12-04T16:00:00.000Z",
+      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "tags": [
+        "模型",
+        "产品"
+      ],
+      "category": "公司动态"
+    },
     {
       "id": "1rcuy9e",
       "title": "Knowledge compression and reuse in AI and human contributions to mathematics",
@@ -519,21 +533,6 @@
         "研究"
       ],
       "category": "研究论文"
-    },
-    {
-      "id": "1rcvjpw",
-      "title": "Garbage In, Verified Out When the Verifier Is Wrong",
-      "url": "https://arxiv.org/abs/2612.05155",
-      "source": "arXiv cs.AI",
-      "sourceUrl": "https://export.arxiv.org/rss/cs.AI",
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "summary": "arXiv:2612.05155v1 Announce Type: new Abstract: A growing family of AI systems lets a large language model propose an answer and accepts it only after an external checker, called a verifier, approves it. The design assumes that the verifier is right. This retr",
-      "tags": [
-        "模型",
-        "产品",
-        "研究"
-      ],
-      "category": "研究论文"
     }
   ],
   "sources": [
@@ -541,7 +540,7 @@
       "name": "OpenAI",
       "url": "https://openai.com/news/rss.xml",
       "ok": true,
-      "count": 1444
+      "count": 1446
     },
     {
       "name": "Google AI",
@@ -565,13 +564,11 @@
     {
       "name": "arXiv cs.CL",
       "url": "https://export.arxiv.org/rss/cs.CL",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP 403"
+      "ok": true,
+      "count": 184
     }
   ],
   "warnings": [
-    "arXiv cs.LG: HTTP 403",
-    "arXiv cs.CL: HTTP 403"
+    "arXiv cs.LG: HTTP 403"
   ]
 }
