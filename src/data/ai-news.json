@@ -1,6 +1,19 @@
 {
-  "generatedAt": "2026-12-07T04:17:20.149Z",
+  "generatedAt": "2026-12-08T08:13:40.616Z",
   "items": [
+    {
+      "id": "11thbcf",
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "source": "Google AI",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/rss/",
+      "publishedAt": "2026-12-07T18:00:00.000Z",
+      "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
+      "tags": [
+        "AI"
+      ],
+      "category": "公司动态"
+    },
     {
       "id": "1pka3xj",
       "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
@@ -340,15 +353,15 @@
       "category": "公司动态"
     },
     {
-      "id": "ev9urc",
-      "title": "How iFood scales coding agents across 15,000 repositories",
-      "url": "https://openai.com/business/customer-stories/ifood",
+      "id": "bjsazp",
+      "title": "How Intentful uses dots to make more time for growth",
+      "url": "https://openai.com/business/customer-stories/intentful-dots",
       "source": "OpenAI",
       "sourceUrl": "https://openai.com/news/rss.xml",
       "publishedAt": "2026-11-24T00:00:00.000Z",
-      "summary": "",
+      "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
       "tags": [
-        "Agent"
+        "研究"
       ],
       "category": "公司动态"
     },
@@ -368,15 +381,15 @@
       "category": "公司动态"
     },
     {
-      "id": "bjsazp",
-      "title": "How Intentful uses dots to make more time for growth",
-      "url": "https://openai.com/business/customer-stories/intentful-dots",
+      "id": "ev9urc",
+      "title": "How iFood scales coding agents across 15,000 repositories",
+      "url": "https://openai.com/business/customer-stories/ifood",
       "source": "OpenAI",
       "sourceUrl": "https://openai.com/news/rss.xml",
       "publishedAt": "2026-11-24T00:00:00.000Z",
-      "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
+      "summary": "",
       "tags": [
-        "研究"
+        "Agent"
       ],
       "category": "公司动态"
     },
@@ -474,19 +487,6 @@
       "tags": [
         "模型",
         "研究"
-      ],
-      "category": "公司动态"
-    },
-    {
-      "id": "qeapug",
-      "title": "Can AI help scientists identify promising drug candidates?",
-      "url": "https://openai.com/index/introducing-medchembench",
-      "source": "OpenAI",
-      "sourceUrl": "https://openai.com/news/rss.xml",
-      "publishedAt": "2026-11-20T00:00:00.000Z",
-      "summary": "MedChemBench evaluates how well AI models interpret molecular structures, reason from experimental evidence, and select compounds in early drug discovery.",
-      "tags": [
-        "模型"
       ],
       "category": "公司动态"
     }
