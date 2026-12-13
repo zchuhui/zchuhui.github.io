@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T12:19:34.771Z",
+  "generatedAt": "2026-12-13T09:59:46.413Z",
   "items": [
     {
       "id": "15q9jx",
@@ -502,8 +502,9 @@
     {
       "name": "arXiv cs.AI",
       "url": "https://export.arxiv.org/rss/cs.AI",
-      "ok": true,
-      "count": 0
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 403"
     },
     {
       "name": "arXiv cs.LG",
@@ -521,6 +522,7 @@
     }
   ],
   "warnings": [
+    "arXiv cs.AI: HTTP 403",
     "arXiv cs.LG: HTTP 403",
     "arXiv cs.CL: HTTP 403"
   ]
