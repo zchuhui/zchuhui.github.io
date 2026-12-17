@@ -1,6 +1,20 @@
 {
-  "generatedAt": "2026-12-16T10:12:19.718Z",
+  "generatedAt": "2026-12-17T03:16:14.047Z",
   "items": [
+    {
+      "id": "rnc2i6",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "source": "Google AI",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/rss/",
+      "publishedAt": "2026-12-16T16:00:00.000Z",
+      "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+      "tags": [
+        "模型",
+        "安全"
+      ],
+      "category": "公司动态"
+    },
     {
       "id": "1rdxdwh",
       "title": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
@@ -511,21 +525,6 @@
         "研究"
       ],
       "category": "研究论文"
-    },
-    {
-      "id": "1rdxxyz",
-      "title": "On-premises machine translation of Japanese medical lecture slides into English: a blinded comparison with cloud-based services and human translation",
-      "url": "https://arxiv.org/abs/2612.23587",
-      "source": "arXiv cs.AI",
-      "sourceUrl": "https://export.arxiv.org/rss/cs.AI",
-      "publishedAt": "2026-12-16T05:00:00.000Z",
-      "summary": "arXiv:2612.23587v1 Announce Type: new Abstract: Background: Translating medical lecture slides requires preserving meaning and layout. Cloud services raise concerns about external data transfer. We evaluated an on-premises pipeline for producing editable Engli",
-      "tags": [
-        "模型",
-        "产品",
-        "研究"
-      ],
-      "category": "研究论文"
     }
   ],
   "sources": [
@@ -533,7 +532,7 @@
       "name": "OpenAI",
       "url": "https://openai.com/news/rss.xml",
       "ok": true,
-      "count": 1470
+      "count": 1472
     },
     {
       "name": "Google AI",
@@ -550,9 +549,8 @@
     {
       "name": "arXiv cs.LG",
       "url": "https://export.arxiv.org/rss/cs.LG",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP 403"
+      "ok": true,
+      "count": 389
     },
     {
       "name": "arXiv cs.CL",
@@ -563,7 +561,6 @@
     }
   ],
   "warnings": [
-    "arXiv cs.LG: HTTP 403",
     "arXiv cs.CL: HTTP 403"
   ]
 }
