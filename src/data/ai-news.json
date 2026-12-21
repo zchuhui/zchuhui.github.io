@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T01:56:40.210Z",
+  "generatedAt": "2026-12-21T02:09:01.590Z",
   "items": [
     {
       "id": "8ra8rp",
@@ -510,18 +510,18 @@
     {
       "name": "arXiv cs.LG",
       "url": "https://export.arxiv.org/rss/cs.LG",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP 403"
+      "ok": true,
+      "count": 0
     },
     {
       "name": "arXiv cs.CL",
       "url": "https://export.arxiv.org/rss/cs.CL",
-      "ok": true,
-      "count": 0
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 403"
     }
   ],
   "warnings": [
-    "arXiv cs.LG: HTTP 403"
+    "arXiv cs.CL: HTTP 403"
   ]
 }
