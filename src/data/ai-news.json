@@ -1,6 +1,19 @@
 {
-  "generatedAt": "2026-12-28T02:52:09.120Z",
+  "generatedAt": "2026-12-29T04:39:24.216Z",
   "items": [
+    {
+      "id": "lkgyqv",
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "source": "Google AI",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/rss/",
+      "publishedAt": "2026-12-28T16:00:00.000Z",
+      "summary": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
+      "tags": [
+        "AI"
+      ],
+      "category": "公司动态"
+    },
     {
       "id": "1t9etfk",
       "title": "Animating worlds",
@@ -474,19 +487,6 @@
       "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
       "tags": [
         "Agent"
-      ],
-      "category": "公司动态"
-    },
-    {
-      "id": "jwftvi",
-      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-      "url": "https://openai.com/index/norad-tracks-santa-2026",
-      "source": "OpenAI",
-      "sourceUrl": "https://openai.com/news/rss.xml",
-      "publishedAt": "2026-12-14T20:00:00.000Z",
-      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
-      "tags": [
-        "AI"
       ],
       "category": "公司动态"
     }
