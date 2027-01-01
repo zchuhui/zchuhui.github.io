@@ -1,532 +1,494 @@
 {
-  "generatedAt": "2026-12-31T03:42:42.680Z",
+  "generatedAt": "2027-01-01T03:49:19.635Z",
   "items": [
     {
-      "id": "tb2d6j",
-      "title": "Supervision Mechanisms in Implicit Chain-of-Thought: Targets, Allocation, and Space",
-      "url": "https://arxiv.org/abs/2612.42266",
-      "source": "arXiv cs.CL",
-      "sourceUrl": "https://export.arxiv.org/rss/cs.CL",
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "summary": "arXiv:2612.42266v1 Announce Type: new Abstract: We study supervision mechanisms in implicit chain-of-thought models along three dimensions: the quantities to align (Targets), the updates to supervise directly (Allocation), and the dimension and directions of t",
+      "id": "27hb6j",
+      "title": "60 of our biggest announcements in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "source": "Google AI",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/rss/",
+      "publishedAt": "2026-12-29T15:00:00.000Z",
+      "summary": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
       "tags": [
-        "模型",
-        "研究",
-        "多模态"
+        "模型"
       ],
-      "category": "研究论文"
+      "category": "公司动态"
     },
     {
-      "id": "tb2d79",
-      "title": "Do Better Answers Make Better Learners? Testing a Path to Recursive Self-Improvement in Language Models",
-      "url": "https://arxiv.org/abs/2612.42271",
-      "source": "arXiv cs.CL",
-      "sourceUrl": "https://export.arxiv.org/rss/cs.CL",
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "summary": "arXiv:2612.42271v1 Announce Type: new Abstract: When a language model studies its own answers, which gains carry forward? We tested a path to recursive self-improvement in synthetic worlds where we could check every premise. We compared studying selected concl",
+      "id": "2cztey",
+      "title": "The latest AI news we announced in December 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "source": "Google AI",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/rss/",
+      "publishedAt": "2026-12-29T15:00:00.000Z",
+      "summary": "Here are Google’s latest AI updates from December 2026",
       "tags": [
-        "模型",
-        "研究"
+        "AI"
       ],
-      "category": "研究论文"
+      "category": "公司动态"
     },
     {
-      "id": "tb2d7c",
-      "title": "Acting on Choices That Do Not Stand: Small language models, lost decisions, and the price of a check",
-      "url": "https://arxiv.org/abs/2612.42274",
-      "source": "arXiv cs.CL",
-      "sourceUrl": "https://export.arxiv.org/rss/cs.CL",
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "summary": "arXiv:2612.42274v1 Announce Type: new Abstract: People tell an assistant to \"send the draft we settled on\". We study what three small open language models, the most willing to ask of nine we screened, do when no such decision stands. In 100 constructed session",
+      "id": "lkgyqv",
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "source": "Google AI",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/rss/",
+      "publishedAt": "2026-12-28T16:00:00.000Z",
+      "summary": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
       "tags": [
-        "模型",
-        "研究"
+        "AI"
       ],
-      "category": "研究论文"
+      "category": "公司动态"
     },
     {
-      "id": "tb2d8y",
-      "title": "DSpine2: Scaling Speculative Decoding with Hybrid Linear-Sparse Context and Layer-Wise Propagation",
-      "url": "https://arxiv.org/abs/2612.42290",
-      "source": "arXiv cs.CL",
-      "sourceUrl": "https://export.arxiv.org/rss/cs.CL",
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "summary": "arXiv:2612.42290v1 Announce Type: new Abstract: Modern hybrid foundation models combine sparse or windowed attention caches with fixed-size recurrent linear states, creating two bottlenecks for parallel block speculative decoding. On the memory side, dedicated",
+      "id": "1t9etfk",
+      "title": "Animating worlds",
+      "url": "https://openai.com/index/animating-worlds",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/news/rss.xml",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
       "tags": [
-        "模型",
-        "研究"
+        "AI"
       ],
-      "category": "研究论文"
+      "category": "公司动态"
     },
     {
-      "id": "tb2dx8",
-      "title": "Limited Benefits of Artificial Language Pre-pretraining in Low-Resource Settings: Evidence from 19 Languages",
-      "url": "https://arxiv.org/abs/2612.42366",
-      "source": "arXiv cs.CL",
-      "sourceUrl": "https://export.arxiv.org/rss/cs.CL",
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "summary": "arXiv:2612.42366v1 Announce Type: new Abstract: Pre-pretraining language models on artificial languages has recently emerged as a way to induce structural biases that facilitate the learning of natural language. This strategy would be most valuable for low-res",
+      "id": "wbpnp0",
+      "title": "A Sonnet for Another Machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/news/rss.xml",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
       "tags": [
-        "模型",
-        "研究"
-      ],
-      "category": "研究论文"
-    },
-    {
-      "id": "tb2dyu",
-      "title": "Speech-LLM for Faithful Disfluency-aware L2 Transcription",
-      "url": "https://arxiv.org/abs/2612.42382",
-      "source": "arXiv cs.CL",
-      "sourceUrl": "https://export.arxiv.org/rss/cs.CL",
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "summary": "arXiv:2612.42382v1 Announce Type: new Abstract: Automatic speech recognition (ASR) for second-language (L2) learner speech remains challenging, as disfluency tags such as false starts and hesitations carry diagnostic value for proficiency assessment yet are sy",
-      "tags": [
-        "模型",
-        "产品",
-        "研究"
-      ],
-      "category": "研究论文"
-    },
-    {
-      "id": "tb2elf",
-      "title": "Reading Is Not Endorsing: Low-Dimensional Control of Religious Claim Endorsement in Language Models",
-      "url": "https://arxiv.org/abs/2612.42439",
-      "source": "arXiv cs.CL",
-      "sourceUrl": "https://export.arxiv.org/rss/cs.CL",
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "summary": "arXiv:2612.42439v1 Announce Type: new Abstract: Language models are increasingly used as stand-ins for people, for example to study how customers or voters would respond to a decision. A common way to give a model the views of a group is to have it read the gr",
-      "tags": [
-        "模型",
-        "研究",
-        "开源"
-      ],
-      "category": "研究论文"
-    },
-    {
-      "id": "tb2en4",
-      "title": "Put the Gold Labels on the Shortcut-Breaking Data: Label Allocation for Robust Distillation from LLM Teachers",
-      "url": "https://arxiv.org/abs/2612.42458",
-      "source": "arXiv cs.CL",
-      "sourceUrl": "https://export.arxiv.org/rss/cs.CL",
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "summary": "arXiv:2612.42458v1 Announce Type: new Abstract: Small classifiers are distilled from a large language model teacher's labels and made robust by adding training pairs that break a shortcut, a surface cue that often points to the right label but can mislead mode",
-      "tags": [
-        "模型",
-        "研究"
-      ],
-      "category": "研究论文"
-    },
-    {
-      "id": "tb2ens",
-      "title": "Lightweight Detection of AI-Generated Text Across Domains: A Comparative Study of TF-IDF and Sentence Embedding Classifiers on the HC3 Benchmark",
-      "url": "https://arxiv.org/abs/2612.42461",
-      "source": "arXiv cs.CL",
-      "sourceUrl": "https://export.arxiv.org/rss/cs.CL",
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "summary": "arXiv:2612.42461v1 Announce Type: new Abstract: Most detectors of text written by large language models (LLMs) use fine-tuned transformers or score text with a large language model, which needs a graphics processing unit (GPU). This paper compares five classif",
-      "tags": [
-        "模型",
-        "产品",
-        "研究"
-      ],
-      "category": "研究论文"
-    },
-    {
-      "id": "tb2fa7",
-      "title": "LLMs and Formal Grammar",
-      "url": "https://arxiv.org/abs/2612.42512",
-      "source": "arXiv cs.CL",
-      "sourceUrl": "https://export.arxiv.org/rss/cs.CL",
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "summary": "arXiv:2612.42512v2 Announce Type: new Abstract: Do large language models (LLMs) genuinely understand language, or are they merely stochastic parrots? We take the position that this is a false dichotomy. Externally, the token-generation process of an LLM is fai",
-      "tags": [
-        "模型",
-        "产品",
-        "研究"
-      ],
-      "category": "研究论文"
-    },
-    {
-      "id": "tb2fc1",
-      "title": "What Does Mamba Forget, and When? Per-Concept Memory Half-Lives in the State of Selective State Space Models",
-      "url": "https://arxiv.org/abs/2612.42536",
-      "source": "arXiv cs.CL",
-      "sourceUrl": "https://export.arxiv.org/rss/cs.CL",
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "summary": "arXiv:2612.42536v1 Announce Type: new Abstract: A state space model (SSM) such as Mamba keeps a fixed-size recurrent state, so it must discard information as context grows. Prior work has measured when Mamba's state loses information, but not what kind of sema",
-      "tags": [
-        "模型",
-        "产品",
-        "研究"
-      ],
-      "category": "研究论文"
-    },
-    {
-      "id": "tb2fei",
-      "title": "Pointwise KL Clipping and Late-Training Drift in On-Policy Self-Distillation",
-      "url": "https://arxiv.org/abs/2612.42562",
-      "source": "arXiv cs.CL",
-      "sourceUrl": "https://export.arxiv.org/rss/cs.CL",
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "summary": "arXiv:2612.42562v1 Announce Type: new Abstract: On-policy self-distillation (OPSD) fine-tunes a reasoning model on its own sampled solutions, with the same model, shown the reference solution, acting as the teacher. Its gains are fragile: accuracy improves for",
-      "tags": [
-        "模型",
-        "研究",
+        "Agent",
         "安全"
       ],
-      "category": "研究论文"
+      "category": "公司动态"
     },
     {
-      "id": "tb2fg6",
-      "title": "InquiryDx: Diagnostic-State-Guided Active Evidence Acquisition for Clinical Diagnosis",
-      "url": "https://arxiv.org/abs/2612.42580",
-      "source": "arXiv cs.CL",
-      "sourceUrl": "https://export.arxiv.org/rss/cs.CL",
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "summary": "arXiv:2612.42580v1 Announce Type: new Abstract: Large language models (LLMs) reason well over fixed case narratives, while recent medical agents extend diagnosis to multi-turn inquiry. Yet clinical diagnosis under incomplete information requires more than sust",
+      "id": "e7hasp",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/news/rss.xml",
+      "publishedAt": "2026-12-22T19:00:00.000Z",
+      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
       "tags": [
         "模型",
-        "Agent",
-        "研究"
-      ],
-      "category": "研究论文"
-    },
-    {
-      "id": "tb2fgb",
-      "title": "FARO: Detecting Errors in Written Medical Answers from a Language Model's Final-Token Activations",
-      "url": "https://arxiv.org/abs/2612.42585",
-      "source": "arXiv cs.CL",
-      "sourceUrl": "https://export.arxiv.org/rss/cs.CL",
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "summary": "arXiv:2612.42585v1 Announce Type: new Abstract: Language models state wrong medical answers as confidently as right ones, which leaves a reader little to go on. We show that a model's internal activity separates the two better than its outputs do. FARO (Final-",
-      "tags": [
-        "模型",
-        "产品",
-        "研究"
-      ],
-      "category": "研究论文"
-    },
-    {
-      "id": "tb2g0x",
-      "title": "Does Confidence Track Knowledge? Disentangling Generation, Verification, and Metacognition under Controlled Pretraining Exposure",
-      "url": "https://arxiv.org/abs/2612.42613",
-      "source": "arXiv cs.CL",
-      "sourceUrl": "https://export.arxiv.org/rss/cs.CL",
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "summary": "arXiv:2612.42613v1 Announce Type: new Abstract: When two language models give different answers to the same question, can their confidence tell us which one to trust? Both models may recognize a difficult question even if only one of them can solve it. At thre",
-      "tags": [
-        "模型",
-        "研究"
-      ],
-      "category": "研究论文"
-    },
-    {
-      "id": "tb2g2p",
-      "title": "Longer Company, Lower Scores: Neighbor-Length Contamination in Batched LLM-as-Judge Scoring",
-      "url": "https://arxiv.org/abs/2612.42635",
-      "source": "arXiv cs.CL",
-      "sourceUrl": "https://export.arxiv.org/rss/cs.CL",
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "summary": "arXiv:2612.42635v1 Announce Type: new Abstract: Large language models are widely used as pointwise judges that assign each response an absolute score; in batched pointwise scoring, several candidates are scored together in a single call. Unfortunately, such sc",
-      "tags": [
-        "模型",
-        "研究"
-      ],
-      "category": "研究论文"
-    },
-    {
-      "id": "tb2g71",
-      "title": "Inheriting Generalizable Knowledge from LLMs to Diverse Vertical Tasks",
-      "url": "https://arxiv.org/abs/2612.42686",
-      "source": "arXiv cs.CL",
-      "sourceUrl": "https://export.arxiv.org/rss/cs.CL",
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "summary": "arXiv:2612.42686v1 Announce Type: new Abstract: Large language models (LLMs) have demonstrated remarkable generalization across diverse tasks, suggesting the existence of task-agnostic, generalizable knowledge encoded within them. However, how to systematicall",
-      "tags": [
-        "模型",
-        "研究",
-        "安全"
-      ],
-      "category": "研究论文"
-    },
-    {
-      "id": "tb2gse",
-      "title": "LoopIn: Closed-Loop Latent Reasoning with Frozen Large Language Models",
-      "url": "https://arxiv.org/abs/2612.42720",
-      "source": "arXiv cs.CL",
-      "sourceUrl": "https://export.arxiv.org/rss/cs.CL",
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "summary": "arXiv:2612.42720v1 Announce Type: new Abstract: Latent reasoning lowers chain-of-thought (CoT) token cost in large language models (LLMs) by moving intermediate steps into continuous vectors. Despite recent progress, existing methods face a dilemma: in-model m",
-      "tags": [
-        "模型",
-        "研究",
-        "多模态"
-      ],
-      "category": "研究论文"
-    },
-    {
-      "id": "tb2gxl",
-      "title": "A Unified Framework for Bank-Level Question Generation via Pedagogical Knowledge Planning",
-      "url": "https://arxiv.org/abs/2612.42781",
-      "source": "arXiv cs.CL",
-      "sourceUrl": "https://export.arxiv.org/rss/cs.CL",
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "summary": "arXiv:2612.42781v2 Announce Type: new Abstract: The rise of large-scale personalized learning has increased the need for question banks that are both scalable and personalized. However, existing automatic generation methods still fall short in bank-level knowl",
-      "tags": [
-        "产品",
-        "研究",
-        "安全"
-      ],
-      "category": "研究论文"
-    },
-    {
-      "id": "tb2i9y",
-      "title": "Understanding and Improving LLM Reasoning Reliability in Multimodal Geometry Proofs",
-      "url": "https://arxiv.org/abs/2612.42926",
-      "source": "arXiv cs.CL",
-      "sourceUrl": "https://export.arxiv.org/rss/cs.CL",
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "summary": "arXiv:2612.42926v1 Announce Type: new Abstract: Large language models (LLMs) have shown promising capabilities in mathematical reasoning, yet their reliability remains challenging due to reasoning failures in generated proofs. Geometry proof tasks further ampl",
-      "tags": [
-        "模型",
-        "产品",
-        "研究"
-      ],
-      "category": "研究论文"
-    },
-    {
-      "id": "tb2iaw",
-      "title": "OrderCover: Structure-Aware Budgeted Search over Prompt-Component Orders",
-      "url": "https://arxiv.org/abs/2612.42939",
-      "source": "arXiv cs.CL",
-      "sourceUrl": "https://export.arxiv.org/rss/cs.CL",
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "summary": "arXiv:2612.42939v1 Announce Type: new Abstract: Prompt optimization typically rewrites instructions or selects demonstrations, although reordering existing components can change model behavior while keeping their text fixed. We formulate fixed-content prompt-o",
-      "tags": [
-        "模型",
-        "产品",
-        "研究"
-      ],
-      "category": "研究论文"
-    },
-    {
-      "id": "tb2ici",
-      "title": "The Intelligence Control Plane: Optimizing Intelligence per Joule and per Dollar for Agentic Tasks",
-      "url": "https://arxiv.org/abs/2612.42955",
-      "source": "arXiv cs.CL",
-      "sourceUrl": "https://export.arxiv.org/rss/cs.CL",
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "summary": "arXiv:2612.42955v1 Announce Type: new Abstract: Language model inference is shifting toward agentic tasks that run for hundreds of model turns, so deployments should be evaluated per completed task rather than per model query. Completing a task spans the model",
-      "tags": [
-        "模型",
-        "Agent",
-        "研究"
-      ],
-      "category": "研究论文"
-    },
-    {
-      "id": "tb2ynu",
-      "title": "Do RWKV Models Pivot Through English? A Calibrated and Causal Study",
-      "url": "https://arxiv.org/abs/2612.43057",
-      "source": "arXiv cs.CL",
-      "sourceUrl": "https://export.arxiv.org/rss/cs.CL",
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "summary": "arXiv:2612.43057v1 Announce Type: new Abstract: Transformer-based Large Language Models (LLMs) process non-English inputs through an intermediate English representation, raising questions about explainability and model bias in multilingual settings. It is uncl",
-      "tags": [
-        "模型",
-        "产品",
-        "研究"
-      ],
-      "category": "研究论文"
-    },
-    {
-      "id": "tb2ypm",
-      "title": "\"Human\" by What Standard? How AI Humanizers Enact Human-Like Writing",
-      "url": "https://arxiv.org/abs/2612.43079",
-      "source": "arXiv cs.CL",
-      "sourceUrl": "https://export.arxiv.org/rss/cs.CL",
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "summary": "arXiv:2612.43079v1 Announce Type: new Abstract: With AI use growing and AI-generated text increasingly met with suspicion, AI humanizers have become a common way to make writing appear \"human-like\" and evade AI detectors. These tools claim to bring characteris",
-      "tags": [
-        "产品",
-        "研究"
-      ],
-      "category": "研究论文"
-    },
-    {
-      "id": "tb2zfd",
-      "title": "Feedback Bench: Ranking Products by What Their Users Say in Public",
-      "url": "https://arxiv.org/abs/2612.43166",
-      "source": "arXiv cs.CL",
-      "sourceUrl": "https://export.arxiv.org/rss/cs.CL",
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "summary": "arXiv:2612.43166v1 Announce Type: new Abstract: Controlled tests and short expert reviews record little of what it is like to pay for a product and depend on it for months, and solicited ratings reach only the users who are asked. Users write about that in pub",
-      "tags": [
-        "模型",
-        "Agent",
         "产品"
       ],
-      "category": "研究论文"
+      "category": "公司动态"
     },
     {
-      "id": "tb2zg7",
-      "title": "FakeWorldEval400: A Contract-Grounded Benchmark for Evaluating Multi-User Coordination in Language Agents",
-      "url": "https://arxiv.org/abs/2612.43175",
-      "source": "arXiv cs.CL",
-      "sourceUrl": "https://export.arxiv.org/rss/cs.CL",
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "summary": "arXiv:2612.43175v1 Announce Type: new Abstract: Language agents increasingly operate in workflows involving multiple users, sessions, and evolving permissions, making reliable coordination essential. However, task completion and response quality alone cannot e",
+      "id": "1co936r",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/news/rss.xml",
+      "publishedAt": "2026-12-22T12:00:00.000Z",
+      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
       "tags": [
-        "Agent",
-        "研究"
-      ],
-      "category": "研究论文"
-    },
-    {
-      "id": "tb306r",
-      "title": "Post-Training a Russian-Language Model for Corporate Documents: Experiments, Skill Transfer, and a Comparison with T-Pro 2.0",
-      "url": "https://arxiv.org/abs/2612.43270",
-      "source": "arXiv cs.CL",
-      "sourceUrl": "https://export.arxiv.org/rss/cs.CL",
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "summary": "arXiv:2612.43270v2 Announce Type: new Abstract: Over two months, we adapted Qwen3-32B to work with Russian-language corporate documents. In the October training run, the Kullback-Leibler (KL) divergence between the output distributions of the teacher and stude",
-      "tags": [
-        "模型",
         "产品",
-        "研究"
-      ],
-      "category": "研究论文"
-    },
-    {
-      "id": "tb307s",
-      "title": "Agreement Where It Counts: LLM Judge Validity at the Decision Boundary",
-      "url": "https://arxiv.org/abs/2612.43286",
-      "source": "arXiv cs.CL",
-      "sourceUrl": "https://export.arxiv.org/rss/cs.CL",
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "summary": "arXiv:2612.43286v1 Announce Type: new Abstract: LLM judges are often validated using aggregate agreement with human ratings and then used to make preference or pass/fail decisions. We ask whether aggregate agreement characterizes performance near the decision ",
-      "tags": [
-        "研究"
-      ],
-      "category": "研究论文"
-    },
-    {
-      "id": "tb30xo",
-      "title": "EffConf: Efficient Confidence Calibration for Large Language Models",
-      "url": "https://arxiv.org/abs/2612.43378",
-      "source": "arXiv cs.CL",
-      "sourceUrl": "https://export.arxiv.org/rss/cs.CL",
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "summary": "arXiv:2612.43378v1 Announce Type: new Abstract: Enabling large language models (LLMs) to accurately express confidence in their answers is essential for reliable decision-making, yet current LLMs often verbalize high confidence in incorrect answers. Confidence",
-      "tags": [
-        "模型",
-        "产品",
-        "研究"
-      ],
-      "category": "研究论文"
-    },
-    {
-      "id": "tb30yb",
-      "title": "PhysAdapt: A Framework for Physiologically Adaptive Language Models",
-      "url": "https://arxiv.org/abs/2612.43380",
-      "source": "arXiv cs.CL",
-      "sourceUrl": "https://export.arxiv.org/rss/cs.CL",
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "summary": "arXiv:2612.43380v1 Announce Type: new Abstract: Large language models (LLMs) can communicate with remarkable sophistication, yet have limited direct access to how their communication is experienced. Advances in physiological sensing, representation learning an",
-      "tags": [
-        "模型",
         "研究",
-        "多模态"
+        "安全"
       ],
-      "category": "研究论文"
+      "category": "公司动态"
     },
     {
-      "id": "tb31i5",
-      "title": "AraGuard: Culturally-Aware Arabic Safety Alignment Dataset and Guard Model",
-      "url": "https://arxiv.org/abs/2612.43401",
-      "source": "arXiv cs.CL",
-      "sourceUrl": "https://export.arxiv.org/rss/cs.CL",
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "summary": "arXiv:2612.43401v1 Announce Type: new Abstract: LLM based Guard Models are increasingly becoming a standard component for content moderation and text safety classification. As the adoption and deployment of LLMs continue to grow, the importance of robust guard",
+      "id": "q3intx",
+      "title": "Opening an OpenAI Office in Canada",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/news/rss.xml",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+      "tags": [
+        "AI"
+      ],
+      "category": "公司动态"
+    },
+    {
+      "id": "fk5jx6",
+      "title": "70 of our most helpful tips and prompts of 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+      "source": "Google AI",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/rss/",
+      "publishedAt": "2026-12-21T16:00:00.000Z",
+      "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
+      "tags": [
+        "模型"
+      ],
+      "category": "公司动态"
+    },
+    {
+      "id": "740n4z",
+      "title": "Introducing OpenAI Voyager",
+      "url": "https://openai.com/index/voyager",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/news/rss.xml",
+      "publishedAt": "2026-12-21T14:00:00.000Z",
+      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+      "tags": [
+        "研究"
+      ],
+      "category": "公司动态"
+    },
+    {
+      "id": "1cpf5k6",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/news/rss.xml",
+      "publishedAt": "2026-12-21T06:00:00.000Z",
+      "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+      "tags": [
+        "模型"
+      ],
+      "category": "公司动态"
+    },
+    {
+      "id": "1l6qb6z",
+      "title": "The next generation of game development",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/news/rss.xml",
+      "publishedAt": "2026-12-21T05:44:00.000Z",
+      "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+      "tags": [
+        "模型"
+      ],
+      "category": "公司动态"
+    },
+    {
+      "id": "1edfi1h",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/news/rss.xml",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+      "tags": [
+        "模型"
+      ],
+      "category": "公司动态"
+    },
+    {
+      "id": "1ljn2ro",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/news/rss.xml",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
       "tags": [
         "模型",
         "研究",
         "安全"
       ],
-      "category": "研究论文"
+      "category": "公司动态"
     },
     {
-      "id": "tb31ia",
-      "title": "Active Rule Discovery for Data Agents via Equality Queries",
-      "url": "https://arxiv.org/abs/2612.43406",
-      "source": "arXiv cs.CL",
-      "sourceUrl": "https://export.arxiv.org/rss/cs.CL",
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "summary": "arXiv:2612.43406v1 Announce Type: new Abstract: Data agents can generate several programs to compute a business metric, yet the programs may agree even when they all misinterpret the same rule. We ask how an agent can detect and learn from these errors when a ",
+      "id": "8ra8rp",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "source": "Google AI",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/rss/",
+      "publishedAt": "2026-12-18T16:00:00.000Z",
+      "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
       "tags": [
         "Agent",
         "研究"
       ],
-      "category": "研究论文"
+      "category": "公司动态"
     },
     {
-      "id": "tb31kq",
-      "title": "Exploring Shared Emotion Geometry and Cross-Lingual Control through Language Calibration",
-      "url": "https://arxiv.org/abs/2612.43431",
-      "source": "arXiv cs.CL",
-      "sourceUrl": "https://export.arxiv.org/rss/cs.CL",
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "summary": "arXiv:2612.43431v1 Announce Type: new Abstract: Does a multilingual language model hold one emotion space or one per language? Across 14 languages and 20 emotions the answer is both. Languages agree on how the emotions relate to one another, yet language ident",
+      "id": "1ct9e8u",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/news/rss.xml",
+      "publishedAt": "2026-12-18T11:30:00.000Z",
+      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "tags": [
+        "Agent",
+        "研究"
+      ],
+      "category": "公司动态"
+    },
+    {
+      "id": "rv3t2j",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/news/rss.xml",
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+      "tags": [
+        "模型",
+        "产品"
+      ],
+      "category": "公司动态"
+    },
+    {
+      "id": "6in7so",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/news/rss.xml",
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
       "tags": [
         "模型",
         "产品",
-        "研究"
-      ],
-      "category": "研究论文"
-    },
-    {
-      "id": "tb31ll",
-      "title": "Transition Affinity: A Unified Notion of Geometry for LLMs and Text Corpora",
-      "url": "https://arxiv.org/abs/2612.43441",
-      "source": "arXiv cs.CL",
-      "sourceUrl": "https://export.arxiv.org/rss/cs.CL",
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "summary": "arXiv:2612.43441v1 Announce Type: new Abstract: Transformer next-token predictions induce an argmax partition of the embedding space, where each cell consists of representations for which a given vocabulary token has maximal logit. We first argue that this rep",
-      "tags": [
-        "产品",
-        "研究"
-      ],
-      "category": "研究论文"
-    },
-    {
-      "id": "tb31lq",
-      "title": "Which Object Comes First? How Vision-Language Models Follow Action Order in Robot Instructions",
-      "url": "https://arxiv.org/abs/2612.43446",
-      "source": "arXiv cs.CL",
-      "sourceUrl": "https://export.arxiv.org/rss/cs.CL",
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "summary": "arXiv:2612.43446v1 Announce Type: new Abstract: When an instruction puts two actions in order, vision-language models (VLMs) often mark the wrong object in a photograph. For 73 photographs we write 584 instructions such as \"Select the middle bear before select",
-      "tags": [
-        "模型",
-        "研究",
         "多模态"
       ],
-      "category": "研究论文"
+      "category": "公司动态"
     },
     {
-      "id": "tb328w",
-      "title": "Auditing Prosodic Faithfulness in Audio-LLM Speech Emotion Explanations",
-      "url": "https://arxiv.org/abs/2612.43503",
-      "source": "arXiv cs.CL",
-      "sourceUrl": "https://export.arxiv.org/rss/cs.CL",
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "summary": "arXiv:2612.43503v1 Announce Type: new Abstract: Audio Large Language Models (Audio-LLMs) increasingly explain their speech-emotion predictions by citing vocal delivery such as tone or pitch. A fluent prosodic rationale, however, does not guarantee that prosody",
+      "id": "1clng48",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/news/rss.xml",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+      "tags": [
+        "模型"
+      ],
+      "category": "公司动态"
+    },
+    {
+      "id": "1yfw7zl",
+      "title": "Market beyond your means",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/news/rss.xml",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
       "tags": [
         "模型",
         "产品",
         "研究"
       ],
-      "category": "研究论文"
+      "category": "公司动态"
+    },
+    {
+      "id": "1bgusew",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/news/rss.xml",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+      "tags": [
+        "模型",
+        "产品",
+        "研究"
+      ],
+      "category": "公司动态"
+    },
+    {
+      "id": "1nfpxf6",
+      "title": "From better models to faster inference with Etched",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/news/rss.xml",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "tags": [
+        "模型"
+      ],
+      "category": "公司动态"
+    },
+    {
+      "id": "7xzzf9",
+      "title": "Global post-election report",
+      "url": "https://openai.com/index/global-post-election-report",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/news/rss.xml",
+      "publishedAt": "2026-12-17T17:00:00.000Z",
+      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "tags": [
+        "模型",
+        "产品"
+      ],
+      "category": "公司动态"
+    },
+    {
+      "id": "t6zs7",
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "source": "Google AI",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/rss/",
+      "publishedAt": "2026-12-17T17:00:00.000Z",
+      "summary": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
+      "tags": [
+        "多模态"
+      ],
+      "category": "公司动态"
+    },
+    {
+      "id": "1eslqdr",
+      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+      "source": "Google AI",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/rss/",
+      "publishedAt": "2026-12-17T17:00:00.000Z",
+      "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
+      "tags": [
+        "产品"
+      ],
+      "category": "公司动态"
+    },
+    {
+      "id": "5608d5",
+      "title": "What artists taught us about creative tools in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+      "source": "Google AI",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/rss/",
+      "publishedAt": "2026-12-17T14:00:00.000Z",
+      "summary": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
+      "tags": [
+        "AI"
+      ],
+      "category": "公司动态"
+    },
+    {
+      "id": "bzz8id",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/news/rss.xml",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "tags": [
+        "模型",
+        "产品"
+      ],
+      "category": "公司动态"
+    },
+    {
+      "id": "rnc2i6",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "source": "Google AI",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/rss/",
+      "publishedAt": "2026-12-16T16:00:00.000Z",
+      "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+      "tags": [
+        "模型",
+        "安全"
+      ],
+      "category": "公司动态"
+    },
+    {
+      "id": "yze2tc",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/news/rss.xml",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+      "tags": [
+        "模型"
+      ],
+      "category": "公司动态"
+    },
+    {
+      "id": "y6m8gt",
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/news/rss.xml",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+      "tags": [
+        "产品",
+        "安全"
+      ],
+      "category": "公司动态"
+    },
+    {
+      "id": "1nc2gcw",
+      "title": "The judgement bubble",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/news/rss.xml",
+      "publishedAt": "2026-12-15T18:00:00.000Z",
+      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "tags": [
+        "AI"
+      ],
+      "category": "公司动态"
+    },
+    {
+      "id": "1p9yrsl",
+      "title": "Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/news/rss.xml",
+      "publishedAt": "2026-12-15T18:00:00.000Z",
+      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "tags": [
+        "模型"
+      ],
+      "category": "公司动态"
+    },
+    {
+      "id": "18ciefr",
+      "title": "A more helpful creative agent in Google Flow",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "source": "Google AI",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/rss/",
+      "publishedAt": "2026-12-15T18:00:00.000Z",
+      "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
+      "tags": [
+        "Agent",
+        "多模态"
+      ],
+      "category": "公司动态"
+    },
+    {
+      "id": "7w7qcy",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "source": "Google AI",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/rss/",
+      "publishedAt": "2026-12-15T17:30:00.000Z",
+      "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
+      "tags": [
+        "模型",
+        "研究"
+      ],
+      "category": "公司动态"
+    },
+    {
+      "id": "155nw6y",
+      "title": "How scientists really use AI, according to new data",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+      "source": "Google AI",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/rss/",
+      "publishedAt": "2026-12-15T15:00:00.000Z",
+      "summary": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
+      "tags": [
+        "研究"
+      ],
+      "category": "公司动态"
+    },
+    {
+      "id": "x896ve",
+      "title": "3 things we learned from 60 million AI interactions",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+      "source": "Google AI",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/rss/",
+      "publishedAt": "2026-12-15T14:00:00.000Z",
+      "summary": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
+      "tags": [
+        "产品"
+      ],
+      "category": "公司动态"
     }
   ],
   "sources": [
@@ -558,7 +520,7 @@
       "name": "arXiv cs.CL",
       "url": "https://export.arxiv.org/rss/cs.CL",
       "ok": true,
-      "count": 419
+      "count": 0
     }
   ],
   "warnings": []
